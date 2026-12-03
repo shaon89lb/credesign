@@ -258,3 +258,210 @@ a{
     margin: 0 auto;
     margin-top: 13px;
 }
+
+#experience_part{
+    padding: 68px 0;
+    background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 195, 152, 0.2) 27%,
+    rgba(255, 234, 190, 0.3) 100%
+    );
+}
+.experience_heading{
+    text-align: center;
+}
+.experience_heading h5{
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    color: #101010;
+    margin-bottom: 10px;
+}
+.experience_heading h2{
+    font-family: "Jost", sans-serif;
+    font-weight: 700;
+    font-size: 44px;
+    line-height: 57px;
+    color: #101010;
+    margin-bottom: 50px;
+}
+.educationWrap h3{
+    font-family: "Jost", sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 31px;
+    color: #1E1E1E;
+    margin-bottom: 24px;
+}
+
+.degreeWrap{
+    display: flex;
+    gap: 24px;
+  
+}
+.degrees{
+    background: #FFFFFF;
+    width: 400px;
+    padding: 30px 30px 30px 40px;
+      border-radius: 5px;
+}
+.degrees h4{
+    font-family: "Jost", sans-serif;
+    font-weight: 500;
+    font-size: 21px;
+    line-height: 20px;
+    color: #000000;
+    margin-bottom: 10px;
+}
+.degrees h5{
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    color: #606060;
+    margin-bottom: 16px;
+}
+.degrees p{
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    color: #606060;
+}
+.software_skill h3{
+    font-family: "Jost", sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 31px;
+    color: #1E1E1E;
+    margin-bottom: 24px;
+    margin-top: 24px;
+}
+
+.skillWrap{
+    display: flex;
+    gap: 24px;
+  
+}
+.skill{
+    background: #FFFFFF;
+    width: 400px;
+    padding: 30px 30px 30px 40px;
+      border-radius: 5px;
+}
+.skill h4{
+    font-family: "Jost", sans-serif;
+    font-weight: 500;
+    font-size: 21px;
+    line-height: 20px;
+    color: #000000;
+    margin-bottom: 10px;
+}
+.skill h5{
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    color: #606060;
+    margin-bottom: 16px;
+}
+.skill p{
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    color: #606060;
+}
+.experience h3{
+    font-family: "Jost", sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 31px;
+    color: #1E1E1E;
+    margin-bottom: 24px;
+    margin-top: 24px;
+}
+
+.experienceWrap{
+    display: flex;
+    gap: 24px;
+  
+}
+.experienceitem{
+    background: #FFFFFF;
+    width: 400px;
+    padding: 30px 30px 30px 40px;
+      border-radius: 5px;
+}
+.experienceitem h4{
+    font-family: "Jost", sans-serif;
+    font-weight: 500;
+    font-size: 21px;
+    line-height: 20px;
+    color: #000000;
+    margin-bottom: 10px;
+}
+.experienceitem h5{
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    color: #606060;
+    margin-bottom: 16px;
+}
+.experienceitem p{
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    color: #606060;
+}
+
+#Portfolio_part{
+    padding: 130px 0;
+}
+.portfolio_heading{
+    text-align: center;
+}
+.portfolio_heading h6{
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    color: #101010;
+    margin-bottom: 10px;
+}
+.portfolio_heading h2{
+    font-family: "Jost", sans-serif;
+    font-weight: 700;
+    font-size: 44px;
+    line-height: 57px;
+    color: #101010;
+    margin-bottom: 50px;
+}
+.portfolio_image{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+.feedback_heading{
+    text-align: center;
+}
+.feedback_heading h6{
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    color: #101010;
+    margin-bottom: 10px;
+}
+.feedback_heading h2{
+    font-family: "Jost", sans-serif;
+    font-weight: 700;
+    font-size: 44px;
+    line-height: 57px;
+    color: #101010;
+    margin-bottom: 50px;
+}
